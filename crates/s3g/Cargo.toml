@@ -1,0 +1,16 @@
+[package]
+name = "s3g"
+version.workspace = true
+description = "An S3 gateway — proxy that translates S3-compatible requests across diverse storage backends"
+keywords = ["s3", "storage", "gateway", "object-storage", "proxy"]
+categories = ["network-programming"]
+readme = "README.md"
+edition.workspace = true
+repository.workspace = true
+license.workspace = true
+rust-version.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
